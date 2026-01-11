@@ -1,0 +1,38 @@
+.box {
+  width: 100%;
+  padding: 30px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  text-align: center;
+  border-radius: 12px;
+}
+
+.box h1 {
+  margin: 0;
+  font-size: 36px;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.box h1:hover {
+  color: #ffdd57;
+  transition: color 0.3s ease;
+}
+.box h1:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+.box p {
+  font-size: 18px;
+  color: #ffffff;
+  margin-top: 10px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+.box p a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.box p a:hover {
+  color: #ffdd57;
+  transition: color 0.3s ease;
+}
